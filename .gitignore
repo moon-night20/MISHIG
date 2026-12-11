@@ -1,0 +1,58 @@
+
+# ==========================================
+# MISHG - ADDITIONAL PYTHON PROTECTIONS
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pypackages__/
+
+# Python tools
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+.pdm-python
+.pdm-build/
+.pixi/
+
+# Python packaging
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+MANIFEST
+
+# Python documentation and notebooks
+docs/_build/
+.ipynb_checkpoints/
+site/
+
+# Python application secrets
+.streamlit/secrets.toml
+.pypirc
+.env
+.env.*
+!.env.example
+**/*.db
+.venv*/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+backend/uploads/
+.DS_Store
+
+# IDE settings
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
